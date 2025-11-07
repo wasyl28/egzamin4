@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="egzamin4.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            
+
+            <Label
+                Text="Kalkulator Kalorii"
+                HorizontalTextAlignment="Center"
+                FontSize="25"
+                FontAttributes="Bold"
+                 />
+            
+            <Entry Placeholder="Nazwa posiłku"/>
+            <Entry Placeholder="Kalorie"/>
+            <Entry Placeholder="Białko"/>
+            <Entry Placeholder="Węglowodany"/>
+            <Entry Placeholder="Tłuszcz"/>
+            
+            
+            <Button
+                Text="Dodaj posiłek"               
+                HorizontalOptions="Fill" />
+
+            <Label
+                Text="Dzisiejsze Podsumowanie:"
+                HorizontalTextAlignment="Start"
+                FontSize="15"
+                FontAttributes="Bold"
+                 />
+            <Label
+                Text="Kalorie:"/>
+            <Label
+    Text="Białko:"
+/>
+            <Label
+    Text="Węglowodany:"/>
+            <Label
+    Text="Tłuszcz:"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
